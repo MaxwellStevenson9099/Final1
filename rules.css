@@ -1,0 +1,16 @@
+/* Style the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+h1 {
+  color: rgb(1, 1, 75);
+  text-align: center;
+}
+
+p {
+  color: rgb(78, 1, 1);
+  font-size: 20px;
+  line-height: 1.5;
+}
